@@ -1,0 +1,21 @@
+{
+  "name": "instagram-agent",
+  "description": "13 مهارة Claude لإدارة حساب إنستغرام باللهجة العراقية. معربة عن مشروع Jake Schincariol.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "repository": "https://github.com/Jakeschincariol/instagram-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "reels",
+    "content",
+    "writing",
+    "humanizer",
+    "social",
+    "marketing"
+  ]
+}

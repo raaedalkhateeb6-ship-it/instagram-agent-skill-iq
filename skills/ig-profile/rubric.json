@@ -1,0 +1,79 @@
+{
+ "version": "1.0-ar-iq",
+ "total": 100,
+ "note": "12 بنداً من 100. قيّم بصدق.",
+ "items": [
+  {
+   "id": "name_field",
+   "points": 12,
+   "full_marks": "حقل الاسم فيه الاسم والمجال بكلمات يبحث عنها الناس",
+   "common_fail": "اسم فقط"
+  },
+  {
+   "id": "bio_first_line",
+   "points": 12,
+   "full_marks": "أول سطر: لمن ومالذي يتغير عنده",
+   "common_fail": "ألقاب وإيموجي"
+  },
+  {
+   "id": "bio_body",
+   "points": 8,
+   "full_marks": "دليل واحد أو عرض محدد بجمل",
+   "common_fail": "كلمات مبعثرة أو فراغ"
+  },
+  {
+   "id": "pinned_three",
+   "points": 10,
+   "full_marks": "ثلاثة مثبتة: دليل، شرح العرض، تعريف",
+   "common_fail": "ماكو تثبيت"
+  },
+  {
+   "id": "link",
+   "points": 8,
+   "full_marks": "رابط واحد يطابق وعد البايو (أو واتساب)",
+   "common_fail": "قائمة طويلة أو بلا رابط"
+  },
+  {
+   "id": "highlights",
+   "points": 8,
+   "full_marks": "4-6 هايلايت بأسئلة الزبون: الأسعار، الأعمال، طريقة الطلب",
+   "common_fail": "أسماء عشوائية"
+  },
+  {
+   "id": "grid_legibility",
+   "points": 8,
+   "full_marks": "أول تسعة أغلفة مقروءة وتبين مجال الحساب",
+   "common_fail": "وجوه بلا عنوان"
+  },
+  {
+   "id": "photo",
+   "points": 6,
+   "full_marks": "وجه أو شعار واضح بحجم صغير",
+   "common_fail": "صورة بعيدة أو مظلمة"
+  },
+  {
+   "id": "handle",
+   "points": 6,
+   "full_marks": "يوزر سهل النطق وموحد بالمنصات",
+   "common_fail": "شرطات وأرقام"
+  },
+  {
+   "id": "category_contact",
+   "points": 6,
+   "full_marks": "حساب احترافي بتصنيف صحيح وأزرار تواصل شغالة",
+   "common_fail": "حساب شخصي"
+  },
+  {
+   "id": "recent_activity",
+   "points": 10,
+   "full_marks": "نشر خلال 7 أيام ورد على التعليقات",
+   "common_fail": "انقطاع أسابيع"
+  },
+  {
+   "id": "story_presence",
+   "points": 6,
+   "full_marks": "ستوري أغلب الأيام",
+   "common_fail": "ماكو ستوري"
+  }
+ ]
+}

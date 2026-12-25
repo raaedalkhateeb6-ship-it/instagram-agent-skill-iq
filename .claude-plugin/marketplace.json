@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "instagram-agent-skill",
+  "description": "13 مهارة Claude لإدارة حساب إنستغرام باللهجة العراقية. معربة عن مشروع Jake Schincariol.",
+  "owner": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "plugins": [
+    {
+      "name": "instagram-agent",
+      "description": "نسخة عراقية من مهارات إنستغرام.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Jakeschincariol/instagram-agent-skill"
+    }
+  ]
+}
